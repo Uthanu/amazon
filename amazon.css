@@ -1,0 +1,53 @@
+#container{
+    height: 60px;
+    background-color: black;
+    border: 5px  solid white;
+    
+    
+}
+body{
+    background-color:rgb(35, 47, 62);
+}
+#no1{
+    color: darkorange;
+    display: inline-block;
+    padding-right: 200px;
+    box-sizing: border-box;
+    font-size: 25px;
+    padding-top: 10px;
+    text-decoration: none;
+    padding-left: 5px;
+
+
+
+}
+#anchor{
+    text-decoration: none;
+    color: aliceblue;
+      padding-right: 200px;
+    
+}
+#cart{
+    color: aliceblue;
+    display: inline-block;
+    padding-right: 200px;
+    text-decoration: none;
+}
+#contact{
+    color: aliceblue;
+    display: inline-block;
+    padding-right: 200px;
+    text-decoration: none;
+}
+button{
+    color: aliceblue;
+    background-color: orange;
+}
+
+footer{
+    color: aliceblue;
+    background-color: black;
+    margin-top: 48%;
+    padding: 20px 10px;
+    text-align: center;
+}
